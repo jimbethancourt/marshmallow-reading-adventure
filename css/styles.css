@@ -1,0 +1,268 @@
+/* ============================================
+   Marshmallow Reading Adventure - Main Styles
+   Dyslexic-friendly design with high contrast
+   ============================================ */
+
+:root {
+  /* Color palette - high contrast, calming */
+  --bg-primary: #1a1a2e;
+  --bg-secondary: #16213e;
+  --bg-accent: #0f3460;
+  --text-primary: #ffffff;
+  --text-secondary: #e8e8e8;
+  --accent-primary: #e94560;
+  --accent-secondary: #ff6b6b;
+  --success: #4ade80;
+  --warning: #fbbf24;
+
+  /* Dyslexic-friendly settings */
+  --font-family: 'OpenDyslexic', 'Comic Sans MS', 'Arial', sans-serif;
+  --letter-spacing: 0.12em;
+  --word-spacing: 0.16em;
+  --line-height: 1.8;
+  --font-size-base: 18px;
+  --font-size-large: 24px;
+  --font-size-display: 72px;
+  --font-size-title: 48px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family);
+  font-size: var(--font-size-base);
+  letter-spacing: var(--letter-spacing);
+  word-spacing: var(--word-spacing);
+  line-height: var(--line-height);
+  background: linear-gradient(135deg, var(--bg-primary) 0%, var(--bg-secondary) 100%);
+  color: var(--text-primary);
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+/* ============================================
+   Game Container
+   ============================================ */
+
+#game-container {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#game-canvas {
+  border-radius: 12px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  max-width: 100%;
+  max-height: 100%;
+}
+
+/* ============================================
+   Overlays
+   ============================================ */
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(26, 26, 46, 0.95);
+  z-index: 100;
+  transition: opacity 0.3s ease;
+}
+
+.overlay.hidden {
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ============================================
+   Loading Screen
+   ============================================ */
+
+.loading-content {
+  text-align: center;
+  padding: 40px;
+}
+
+.loading-content h1 {
+  font-size: var(--font-size-title);
+  margin-bottom: 30px;
+  color: var(--accent-primary);
+  text-shadow: 0 0 20px rgba(233, 69, 96, 0.5);
+}
+
+.loading-bar {
+  width: 300px;
+  height: 20px;
+  background: var(--bg-accent);
+  border-radius: 10px;
+  overflow: hidden;
+  margin: 0 auto 20px;
+}
+
+.loading-progress {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--accent-primary), var(--accent-secondary));
+  border-radius: 10px;
+  transition: width 0.3s ease;
+}
+
+#loading-text {
+  font-size: var(--font-size-large);
+  color: var(--text-secondary);
+}
+
+/* ============================================
+   Display Overlay (Letter/Word Display)
+   ============================================ */
+
+.display-content {
+  text-align: center;
+  padding: 60px;
+  background: linear-gradient(145deg, var(--bg-secondary), var(--bg-accent));
+  border-radius: 24px;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.6);
+  border: 3px solid var(--accent-primary);
+}
+
+.display-text {
+  font-size: var(--font-size-display);
+  font-weight: bold;
+  color: var(--text-primary);
+  text-shadow: 0 0 30px rgba(255, 255, 255, 0.3);
+  min-width: 200px;
+  padding: 20px 60px;
+}
+
+.display-text .syllable {
+  display: inline-block;
+  padding: 10px 15px;
+  margin: 0 5px;
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.display-text .syllable.highlight {
+  background: var(--accent-primary);
+  transform: scale(1.15);
+  box-shadow: 0 0 30px rgba(233, 69, 96, 0.6);
+}
+
+/* ============================================
+   Main Menu
+   ============================================ */
+
+.menu-content {
+  text-align: center;
+  padding: 60px;
+}
+
+.menu-content h1 {
+  font-size: var(--font-size-title);
+  margin-bottom: 50px;
+  color: var(--accent-primary);
+  text-shadow: 0 0 20px rgba(233, 69, 96, 0.5);
+}
+
+.menu-button {
+  display: block;
+  width: 280px;
+  margin: 20px auto;
+  padding: 20px 40px;
+  font-family: var(--font-family);
+  font-size: var(--font-size-large);
+  font-weight: bold;
+  letter-spacing: var(--letter-spacing);
+  color: var(--text-primary);
+  background: linear-gradient(145deg, var(--accent-primary), var(--accent-secondary));
+  border: none;
+  border-radius: 16px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 8px 25px rgba(233, 69, 96, 0.4);
+}
+
+.menu-button:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 12px 35px rgba(233, 69, 96, 0.6);
+}
+
+.menu-button:active {
+  transform: translateY(-2px) scale(1.01);
+}
+
+.menu-button:focus {
+  outline: 3px solid var(--success);
+  outline-offset: 4px;
+}
+
+/* Level Select Specifics */
+.level-button {
+  background: linear-gradient(145deg, var(--bg-accent), var(--bg-secondary));
+  border: 3px solid var(--accent-primary);
+}
+
+.level-button:hover {
+  background: linear-gradient(145deg, var(--accent-primary), var(--accent-secondary));
+  box-shadow: 0 12px 35px rgba(233, 69, 96, 0.6);
+}
+
+.back-button {
+  background: transparent;
+  border: 3px solid var(--text-secondary);
+  color: var(--text-secondary);
+  box-shadow: none;
+  font-size: var(--font-size-base);
+  width: auto;
+  padding: 10px 30px;
+}
+
+.back-button:hover {
+  background: var(--bg-accent);
+  color: var(--text-primary);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* ============================================
+   Accessibility
+   ============================================ */
+
+/* High contrast focus indicators */
+*:focus-visible {
+  outline: 3px solid var(--success);
+  outline-offset: 4px;
+}
+
+/* Reduced motion preference */
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Large text mode */
+@media (min-width: 1200px) {
+  :root {
+    --font-size-base: 20px;
+    --font-size-large: 28px;
+    --font-size-display: 96px;
+    --font-size-title: 56px;
+  }
+}

@@ -1,0 +1,160 @@
+{
+    "letters": [
+        {
+            "char": "A",
+            "name": "A",
+            "sound": "ay",
+            "phoneme": "/eɪ/"
+        },
+        {
+            "char": "B",
+            "name": "B",
+            "sound": "buh",
+            "phoneme": "/b/"
+        },
+        {
+            "char": "C",
+            "name": "C",
+            "sound": "kuh",
+            "phoneme": "/k/"
+        },
+        {
+            "char": "D",
+            "name": "D",
+            "sound": "duh",
+            "phoneme": "/d/"
+        },
+        {
+            "char": "E",
+            "name": "E",
+            "sound": "ee",
+            "phoneme": "/iː/"
+        },
+        {
+            "char": "F",
+            "name": "F",
+            "sound": "fff",
+            "phoneme": "/f/"
+        },
+        {
+            "char": "G",
+            "name": "G",
+            "sound": "guh",
+            "phoneme": "/ɡ/"
+        },
+        {
+            "char": "H",
+            "name": "H",
+            "sound": "huh",
+            "phoneme": "/h/"
+        },
+        {
+            "char": "I",
+            "name": "I",
+            "sound": "eye",
+            "phoneme": "/aɪ/"
+        },
+        {
+            "char": "J",
+            "name": "J",
+            "sound": "juh",
+            "phoneme": "/dʒ/"
+        },
+        {
+            "char": "K",
+            "name": "K",
+            "sound": "kuh",
+            "phoneme": "/k/"
+        },
+        {
+            "char": "L",
+            "name": "L",
+            "sound": "lll",
+            "phoneme": "/l/"
+        },
+        {
+            "char": "M",
+            "name": "M",
+            "sound": "mmm",
+            "phoneme": "/m/"
+        },
+        {
+            "char": "N",
+            "name": "N",
+            "sound": "nnn",
+            "phoneme": "/n/"
+        },
+        {
+            "char": "O",
+            "name": "O",
+            "sound": "oh",
+            "phoneme": "/oʊ/"
+        },
+        {
+            "char": "P",
+            "name": "P",
+            "sound": "puh",
+            "phoneme": "/p/"
+        },
+        {
+            "char": "Q",
+            "name": "Q",
+            "sound": "kwuh",
+            "phoneme": "/kw/"
+        },
+        {
+            "char": "R",
+            "name": "R",
+            "sound": "rrr",
+            "phoneme": "/ɹ/"
+        },
+        {
+            "char": "S",
+            "name": "S",
+            "sound": "sss",
+            "phoneme": "/s/"
+        },
+        {
+            "char": "T",
+            "name": "T",
+            "sound": "tuh",
+            "phoneme": "/t/"
+        },
+        {
+            "char": "U",
+            "name": "U",
+            "sound": "you",
+            "phoneme": "/juː/"
+        },
+        {
+            "char": "V",
+            "name": "V",
+            "sound": "vvv",
+            "phoneme": "/v/"
+        },
+        {
+            "char": "W",
+            "name": "W",
+            "sound": "wuh",
+            "phoneme": "/w/"
+        },
+        {
+            "char": "X",
+            "name": "X",
+            "sound": "ks",
+            "phoneme": "/ks/"
+        },
+        {
+            "char": "Y",
+            "name": "Y",
+            "sound": "yuh",
+            "phoneme": "/j/"
+        },
+        {
+            "char": "Z",
+            "name": "Z",
+            "sound": "zzz",
+            "phoneme": "/z/"
+        }
+    ]
+}

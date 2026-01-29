@@ -1,0 +1,299 @@
+{
+    "sightWords": [
+        {
+            "word": "the",
+            "syllables": [
+                "the"
+            ]
+        },
+        {
+            "word": "and",
+            "syllables": [
+                "and"
+            ]
+        },
+        {
+            "word": "a",
+            "syllables": [
+                "a"
+            ]
+        },
+        {
+            "word": "to",
+            "syllables": [
+                "to"
+            ]
+        },
+        {
+            "word": "said",
+            "syllables": [
+                "said"
+            ]
+        },
+        {
+            "word": "you",
+            "syllables": [
+                "you"
+            ]
+        },
+        {
+            "word": "is",
+            "syllables": [
+                "is"
+            ]
+        },
+        {
+            "word": "was",
+            "syllables": [
+                "was"
+            ]
+        },
+        {
+            "word": "are",
+            "syllables": [
+                "are"
+            ]
+        },
+        {
+            "word": "have",
+            "syllables": [
+                "have"
+            ]
+        },
+        {
+            "word": "they",
+            "syllables": [
+                "they"
+            ]
+        },
+        {
+            "word": "come",
+            "syllables": [
+                "come"
+            ]
+        },
+        {
+            "word": "some",
+            "syllables": [
+                "some"
+            ]
+        },
+        {
+            "word": "from",
+            "syllables": [
+                "from"
+            ]
+        },
+        {
+            "word": "were",
+            "syllables": [
+                "were"
+            ]
+        },
+        {
+            "word": "what",
+            "syllables": [
+                "what"
+            ]
+        },
+        {
+            "word": "there",
+            "syllables": [
+                "there"
+            ]
+        },
+        {
+            "word": "would",
+            "syllables": [
+                "would"
+            ]
+        },
+        {
+            "word": "could",
+            "syllables": [
+                "could"
+            ]
+        },
+        {
+            "word": "should",
+            "syllables": [
+                "should"
+            ]
+        }
+    ],
+    "decodableWords": [
+        {
+            "word": "cat",
+            "syllables": [
+                "cat"
+            ]
+        },
+        {
+            "word": "dog",
+            "syllables": [
+                "dog"
+            ]
+        },
+        {
+            "word": "run",
+            "syllables": [
+                "run"
+            ]
+        },
+        {
+            "word": "jump",
+            "syllables": [
+                "jump"
+            ]
+        },
+        {
+            "word": "play",
+            "syllables": [
+                "play"
+            ]
+        },
+        {
+            "word": "big",
+            "syllables": [
+                "big"
+            ]
+        },
+        {
+            "word": "red",
+            "syllables": [
+                "red"
+            ]
+        },
+        {
+            "word": "sun",
+            "syllables": [
+                "sun"
+            ]
+        },
+        {
+            "word": "mom",
+            "syllables": [
+                "mom"
+            ]
+        },
+        {
+            "word": "dad",
+            "syllables": [
+                "dad"
+            ]
+        },
+        {
+            "word": "happy",
+            "syllables": [
+                "hap",
+                "py"
+            ]
+        },
+        {
+            "word": "sunny",
+            "syllables": [
+                "sun",
+                "ny"
+            ]
+        },
+        {
+            "word": "funny",
+            "syllables": [
+                "fun",
+                "ny"
+            ]
+        },
+        {
+            "word": "rabbit",
+            "syllables": [
+                "rab",
+                "bit"
+            ]
+        },
+        {
+            "word": "kitten",
+            "syllables": [
+                "kit",
+                "ten"
+            ]
+        },
+        {
+            "word": "basket",
+            "syllables": [
+                "bas",
+                "ket"
+            ]
+        },
+        {
+            "word": "button",
+            "syllables": [
+                "but",
+                "ton"
+            ]
+        },
+        {
+            "word": "carrot",
+            "syllables": [
+                "car",
+                "rot"
+            ]
+        },
+        {
+            "word": "elephant",
+            "syllables": [
+                "el",
+                "e",
+                "phant"
+            ]
+        },
+        {
+            "word": "butterfly",
+            "syllables": [
+                "but",
+                "ter",
+                "fly"
+            ]
+        },
+        {
+            "word": "beautiful",
+            "syllables": [
+                "beau",
+                "ti",
+                "ful"
+            ]
+        },
+        {
+            "word": "family",
+            "syllables": [
+                "fam",
+                "i",
+                "ly"
+            ]
+        },
+        {
+            "word": "together",
+            "syllables": [
+                "to",
+                "geth",
+                "er"
+            ]
+        },
+        {
+            "word": "umbrella",
+            "syllables": [
+                "um",
+                "brel",
+                "la"
+            ]
+        },
+        {
+            "word": "watermelon",
+            "syllables": [
+                "wa",
+                "ter",
+                "mel",
+                "on"
+            ]
+        }
+    ]
+}

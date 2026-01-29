@@ -1,0 +1,120 @@
+{
+    "syllables": [
+        {
+            "syllable": "at",
+            "example": "cat, bat, hat"
+        },
+        {
+            "syllable": "an",
+            "example": "can, man, pan"
+        },
+        {
+            "syllable": "ap",
+            "example": "cap, map, tap"
+        },
+        {
+            "syllable": "am",
+            "example": "ham, jam, ram"
+        },
+        {
+            "syllable": "ag",
+            "example": "bag, tag, wag"
+        },
+        {
+            "syllable": "et",
+            "example": "pet, wet, get"
+        },
+        {
+            "syllable": "en",
+            "example": "pen, ten, hen"
+        },
+        {
+            "syllable": "ed",
+            "example": "bed, red, fed"
+        },
+        {
+            "syllable": "ell",
+            "example": "bell, fell, well"
+        },
+        {
+            "syllable": "it",
+            "example": "sit, hit, bit"
+        },
+        {
+            "syllable": "in",
+            "example": "pin, win, tin"
+        },
+        {
+            "syllable": "ip",
+            "example": "dip, hip, tip"
+        },
+        {
+            "syllable": "ig",
+            "example": "big, dig, pig"
+        },
+        {
+            "syllable": "ill",
+            "example": "fill, hill, will"
+        },
+        {
+            "syllable": "ot",
+            "example": "hot, pot, dot"
+        },
+        {
+            "syllable": "op",
+            "example": "hop, top, mop"
+        },
+        {
+            "syllable": "og",
+            "example": "dog, fog, log"
+        },
+        {
+            "syllable": "ock",
+            "example": "rock, sock, lock"
+        },
+        {
+            "syllable": "ut",
+            "example": "cut, but, nut"
+        },
+        {
+            "syllable": "un",
+            "example": "fun, run, sun"
+        },
+        {
+            "syllable": "up",
+            "example": "cup, pup, sup"
+        },
+        {
+            "syllable": "ug",
+            "example": "bug, hug, mug"
+        },
+        {
+            "syllable": "uck",
+            "example": "duck, luck, truck"
+        },
+        {
+            "syllable": "ing",
+            "example": "ring, sing, king"
+        },
+        {
+            "syllable": "ang",
+            "example": "bang, hang, rang"
+        },
+        {
+            "syllable": "ong",
+            "example": "long, song, gong"
+        },
+        {
+            "syllable": "ung",
+            "example": "hung, rung, sung"
+        },
+        {
+            "syllable": "tion",
+            "example": "nation, station"
+        },
+        {
+            "syllable": "sion",
+            "example": "vision, mission"
+        }
+    ]
+}

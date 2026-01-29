@@ -1,0 +1,116 @@
+{
+    "blends": [
+        {
+            "blend": "bl",
+            "example": "blue"
+        },
+        {
+            "blend": "br",
+            "example": "brown"
+        },
+        {
+            "blend": "ch",
+            "example": "chair"
+        },
+        {
+            "blend": "cl",
+            "example": "clap"
+        },
+        {
+            "blend": "cr",
+            "example": "crab"
+        },
+        {
+            "blend": "dr",
+            "example": "drum"
+        },
+        {
+            "blend": "fl",
+            "example": "flag"
+        },
+        {
+            "blend": "fr",
+            "example": "frog"
+        },
+        {
+            "blend": "gl",
+            "example": "glad"
+        },
+        {
+            "blend": "gr",
+            "example": "green"
+        },
+        {
+            "blend": "pl",
+            "example": "play"
+        },
+        {
+            "blend": "pr",
+            "example": "pretty"
+        },
+        {
+            "blend": "sc",
+            "example": "scare"
+        },
+        {
+            "blend": "sk",
+            "example": "skip"
+        },
+        {
+            "blend": "sl",
+            "example": "sleep"
+        },
+        {
+            "blend": "sm",
+            "example": "small"
+        },
+        {
+            "blend": "sn",
+            "example": "snow"
+        },
+        {
+            "blend": "sp",
+            "example": "spin"
+        },
+        {
+            "blend": "st",
+            "example": "stop"
+        },
+        {
+            "blend": "sw",
+            "example": "swim"
+        },
+        {
+            "blend": "tr",
+            "example": "tree"
+        },
+        {
+            "blend": "tw",
+            "example": "twin"
+        },
+        {
+            "blend": "th",
+            "example": "the"
+        },
+        {
+            "blend": "sh",
+            "example": "ship"
+        },
+        {
+            "blend": "wh",
+            "example": "what"
+        },
+        {
+            "blend": "ck",
+            "example": "back"
+        },
+        {
+            "blend": "ng",
+            "example": "ring"
+        },
+        {
+            "blend": "nk",
+            "example": "pink"
+        }
+    ]
+}
